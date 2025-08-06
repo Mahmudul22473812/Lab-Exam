@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> -->
+  <link rel="stylesheet" href="style.css">
+  <script src="validation.js"></script>
+  <title>Clinic System</title>
+</head>
+<body>
+  <h2>Clinic Patient Registration</h2>S<br>
+  <div class="center">
+  <form onsubmit="return handleSubmit()">
+    <label for="fullName">Full Name:</label> <br>
+    <input type="text" id="fullName" ><br>
+    <span class="error" id="fullNameError"></span><br>
+
+    <label for="age">Age:</label><br>
+    <input type="number" id="age" ><br>
+    <span class="error" id="ageError"></span><br>
+
+    <label for="phone">Phone Number:</label><br>
+    <input type="text" id="phone" ><br>
+    <span class="error" id="phoneError"></span><br>
+
+    <label for="email">Email Address:</label><br>
+    <input type="text" id="email" ><br>
+    <span class="error" id="emailError"></span><br>
+
+    <label for="insuranceProvider">Insurance Provider:</label><br>
+    <select id="insuranceProvider" >
+      <option value="">---Select Provider---</option>
+      <option value="Sonali">Sonali Life Insurance Company Limited</option>
+      <option value="Chartered">Chartered Life Insurance Company Ltd.</option>
+      <option value="Rupali">Rupali Life Insurance Company Ltd.</option>
+    </select><br><br>
+
+    <label for="policyNumber">Insurance Policy Number:</label><br>
+    <input type="text" id="policyNumber" ><br>
+    <span class="error" id="policyNumberError"></span><br>
+
+    <h2>Additional Information</h2>
+
+    <label for="userName">Username:</label><br>
+    <input type="text" id="userName" ><br>
+    <span class="error" id="userNameError"></span><br>
+
+    <label for="password">Password:</label><br>
+    <input type="password" id="password" ><br>
+    <span class="error" id="passwordError"></span><br>
+
+    <label for="confirmPassword">Confirm Password:</label><br>
+    <input type="password" id="confirmPassword" ><br><br>
+
+    <button type="submit" >Register</button>
+  </form>
+  </div>
+</body>
+</html>
